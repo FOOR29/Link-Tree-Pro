@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 Personal link-in-bio page (Forlán · @foor29) with a Spotify-style music dashboard and a movie diary.
-Data comes from [reelbeat-api](https://github.com/FOOR29/reelbeat-api) (Last.fm, Deezer, Trakt). Do not modify that repo from here.
+Data comes from [reelbeat-api](https://github.com/FOOR29/reelbeat-api) (ListenBrainz, Deezer, Trakt), cloned next to this project at `../reelbeat-api`.
 
 ## Stack
 

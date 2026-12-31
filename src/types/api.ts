@@ -5,7 +5,7 @@ export interface NowPlaying {
   name: string
   artist: string
   artistImage: string | null
-  album: string
+  album: string | null
   image: string | null
   url: string
   /** null while the track is still playing */

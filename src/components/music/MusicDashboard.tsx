@@ -9,7 +9,7 @@ import { NowPlayingCard } from './NowPlayingCard'
 import { TopArtistCard, TopArtistsCard } from './TopArtistCards'
 import { TopSongCard, TopSongsCard } from './TopTrackCards'
 
-// Last.fm updates the current track within seconds; poll it so "Live now" stays current without reloading.
+// ListenBrainz updates the current track within seconds; poll it so "Live now" stays current without reloading.
 const NOW_PLAYING_REFRESH_MS = 15_000
 
 const musicError = {
@@ -95,7 +95,7 @@ function NowPlayingSlot({ state, onRetry }: SlotProps<NowPlaying | null>) {
     return (
       <StatusCard
         title="Nothing played yet"
-        description="Recent scrobbles will appear here as soon as Last.fm reports one."
+        description="Recent listens will appear here as soon as ListenBrainz reports one."
       />
     )
   }

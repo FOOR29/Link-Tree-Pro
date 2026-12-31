@@ -24,7 +24,7 @@ async function getJson<T>(path: string, signal?: AbortSignal): Promise<T> {
   return response.json() as Promise<T>
 }
 
-// null is handled as "nothing played yet", in case the account has no scrobbles.
+// null is handled as "nothing played yet", in case the account has no listens.
 export const getNowPlaying = (signal?: AbortSignal) =>
   getJson<NowPlaying | null>('/api/music/now-playing', signal)
 

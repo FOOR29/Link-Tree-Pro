@@ -20,7 +20,7 @@ export function NowPlayingCard({ track }: { track: NowPlaying }) {
       </CardLabel>
 
       <div className="relative mt-3 w-[62%]">
-        <FallbackImage src={track.image} alt={track.album} kind="cover" className="aspect-square w-full rounded-md" />
+        <FallbackImage src={track.image} alt={track.album ?? track.name} kind="cover" className="aspect-square w-full rounded-md" />
         <FallbackImage
           src={track.artistImage}
           alt={track.artist}

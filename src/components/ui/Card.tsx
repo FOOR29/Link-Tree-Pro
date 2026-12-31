@@ -25,7 +25,7 @@ export function CardLabel({ children, href }: CardLabelProps) {
           href={href}
           target="_blank"
           rel="noreferrer"
-          aria-label="Open on Last.fm"
+          aria-label="Open link"
           className="-m-1 p-1 text-muted transition-[color,translate] duration-300 hover:translate-x-0.5 hover:text-fg"
         >
           <LuChevronRight className="size-4" />

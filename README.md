@@ -6,7 +6,7 @@ Página personal tipo "link in bio" con:
 - **Music:** panel estilo Spotify con lo que estoy escuchando, minutos escuchados, top de artistas y top de canciones.
 - **Movies:** diario de películas vistas con póster, año, puntuación y fecha.
 
-Los datos vienen de mi API [reelbeat-api](https://github.com/FOOR29/reelbeat-api), que limpia la información de Last.fm, Deezer y Trakt.
+Los datos vienen de mi API [reelbeat-api](https://github.com/FOOR29/reelbeat-api), que limpia la información de ListenBrainz, Deezer y Trakt.
 
 ## Tecnologías
 
@@ -168,4 +168,4 @@ VITE_API_URL=http://localhost:3000
 
 ## Créditos de datos
 
-Música vía Last.fm y Deezer · Películas vía Trakt.
+Música vía ListenBrainz y Deezer · Películas vía Trakt.
